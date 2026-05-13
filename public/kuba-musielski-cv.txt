@@ -1,0 +1,20 @@
+Kuba Musielski
+Fullstack Web Developer
+Poland
+
+Email: musielskikuba@gmail.com
+GitHub: https://github.com/kubamusielski
+LinkedIn: https://linkedin.com/in/kubamusielski
+
+Profile
+Fullstack web developer focused on production-ready web applications, from
+database design and API architecture to high-performance user interfaces.
+
+Core Stack
+TypeScript, React, Next.js, Node.js, PostgreSQL, Prisma, Tailwind CSS, Docker,
+AWS, Playwright, Biome, CI/CD.
+
+Selected Work
+Ops Command Center - SaaS dashboard for real-time operational workflows.
+Commerce Engine - Headless storefront with checkout, search, and admin tools.
+Creator Analytics - Unified campaign, audience, and revenue analytics console.
